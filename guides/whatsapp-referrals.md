@@ -27,14 +27,11 @@ Start from the offer. At the practice it is a dental cleaning at half price, val
 
 The voucher goes out with the invoice, on the day of the service. The good experience is still fresh.
 
-```mermaid
-flowchart LR
-  A[Service done] --> B[Voucher with the invoice, same day]
-  B --> C[The CRM waits 15 days]
-  C --> D[WhatsApp reminder, only with consent]
-  D --> E[The friend books]
-  E --> F[The CRM records the source and who sent them]
-```
+1. The service is done, and the invoice goes out with the voucher.
+2. The CRM waits 15 days.
+3. The WhatsApp reminder goes out, only to customers who gave consent.
+4. The friend books.
+5. The CRM records the source and who sent them.
 
 In 2023 the practice used both email and WhatsApp for confirmations and reminders. We kept only WhatsApp, because more people acted on it.
 
